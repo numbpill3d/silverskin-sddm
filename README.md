@@ -49,6 +49,7 @@ Every part is its own upload, so you can take the whole look or just the pieces 
   • Wallpaper ........... https://github.com/numbpill3d/silverskin-wallpaper
   • Player widget ....... https://github.com/numbpill3d/silverskin-player
   • Meter widget ........ https://github.com/numbpill3d/silverskin-meter
+  • Boot splash ......... https://github.com/numbpill3d/silverskin-plymouth
 Everything, plus matching vim, btop, Halloy and Spotify (spicetify) skins and the build scripts: https://github.com/numbpill3d/silverskin
 
 ## License
